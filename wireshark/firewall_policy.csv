@@ -1,0 +1,8 @@
+Order,Ingress,Source,Destination,Protocol_or_state,Action,Description,Evidence_status
+10,WAN1/WAN2,Any,Any,Invalid connection state,DROP,Discard invalid state after confirming firewall tracking and asymmetric path behavior,Provisional
+20,WAN1/WAN2,Any,Approved internal networks,Established or related,PERMIT,Allow valid replies to authorized sessions,Provisional
+30,WAN1/WAN2,Verified approved external peers,Explicitly published service,Approved protocol and port,PERMIT,Only if service owner approves and NAT mapping is verified,Conditional
+40,WAN1/WAN2,Any,Firewall or routed network,Required ICMP/ICMPv6 types,PERMIT,Preserve necessary control traffic according to verified network policy,Conditional
+50,WAN1/WAN2,Any,Protected internal network,New unsolicited inbound,DROP,Default deny external connections not explicitly authorized,Provisional
+60,WAN1/WAN2,Any,Firewall management,Any,DROP,Block public management unless separate approved scoped rule exists,Provisional
+70,WAN1/WAN2,Any,Any,Remaining inbound,DROP,Default deny with rate-limited logging; check provider control plane needs,Provisional

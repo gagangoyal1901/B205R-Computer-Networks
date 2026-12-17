@@ -1,0 +1,6 @@
+2026-12-17 06:35:17,581 INFO Listening on ('127.0.0.1', 5050); TLS=False
+2026-12-17 06:37:23,772 INFO Registration completed
+2026-12-17 06:37:31,431 INFO Authenticated session
+2026-12-17 06:37:59,791 INFO Registration completed
+2026-12-17 06:38:00,678 INFO Authenticated session
+2026-12-17 06:47:55,758 INFO Disconnected ('127.0.0.1', 64407)
