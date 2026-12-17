@@ -1,0 +1,3 @@
+# Python 3.10+ standard library only. Tkinter comes with most Windows Python installations.
+# Linux users may need the distribution's python3-tk package.
+# Wireshark/TShark is an optional external installed program for Task 2.

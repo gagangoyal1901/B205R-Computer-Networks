@@ -1,0 +1,11 @@
+{
+  "host": "127.0.0.1",
+  "port": 5050,
+  "database": "storage/messages.sqlite3",
+  "log_file": "logs/server.log",
+  "tls": false,
+  "certificate": "",
+  "private_key": "",
+  "ca_file": "",
+  "server_name": "localhost"
+}
